@@ -1,0 +1,13 @@
+{
+  "name": "triangle-droit-au-calme",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "png": "node svg-to-png.mjs",
+    "png:2x": "node svg-to-png.mjs 2",
+    "png:watch": "node svg-to-png.mjs --watch"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

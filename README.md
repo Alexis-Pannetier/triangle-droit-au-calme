@@ -1,0 +1,32 @@
+# Triangle Droit au Calme — Logo
+
+Sources SVG du logo et export automatique en PNG.
+
+| Fichier | Description |
+|---|---|
+| `logo_transparent.svg` / `.png` | Logo sur fond transparent |
+| `logo_white.svg` / `.png` | Logo sur fond blanc |
+
+## Installation
+
+```bash
+npm install
+```
+
+## Générer les PNG
+
+```bash
+npm run png          # taille d'origine (740×720)
+npm run png:2x       # double résolution (1480×1440)
+node svg-to-png.mjs 4  # facteur d'échelle libre
+npm run png:watch    # régénère à chaque enregistrement d'un SVG
+```
+
+Chaque `.svg` du dossier est converti en `.png` du même nom (transparence conservée).
+Un nouveau SVG ajouté au dossier est pris en compte sans configuration.
+
+## Automatique dans VS Code
+
+La tâche `.vscode/tasks.json` lance `png:watch` à l'ouverture du dossier.
+À la première ouverture, autoriser les tâches automatiques :
+`Ctrl+Shift+P` → *Tasks: Manage Automatic Tasks* → *Allow*.
