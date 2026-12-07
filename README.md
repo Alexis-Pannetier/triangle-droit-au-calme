@@ -21,8 +21,8 @@ npm install
 ## Générer les PNG
 
 ```bash
-npm run png          # taille d'origine (740×720)
-npm run png:2x       # double résolution (1480×1440)
+npm run png          # taille d'origine (740×685)
+npm run png:2x       # double résolution (1480×1370)
 node svg-to-png.mjs 4  # facteur d'échelle libre
 npm run png:watch    # régénère à chaque enregistrement d'un SVG
 ```
