@@ -1,16 +1,17 @@
 # Triangle Droit au Calme — Logo
 
 <p align="center">
-  <img src="logo_white.png" alt="Logo Triangle Droit au Calme blanc" width="300">
-  <img src="logo_transparent.png" alt="Logo Triangle Droit au Calme transparent" width="300">
+  <img src="logo_triangle.png" alt="Logo Triangle Droit au Calme" width="300">
+  <img src="logo_house.png" alt="Logo Triangle Droit au Calme maison" width="300">
 </p>
 
 Sources SVG du logo et export automatique en PNG.
 
 | Fichier | Description |
 |---|---|
-| `logo_transparent.svg` / `.png` / `.ico` | Colombe et tige découpées (laissent voir le fond) |
-| `logo_white.svg` / `.png` / `.ico` | Colombe et tige en blanc |
+| `logo_triangle.svg` / `.png` / `.ico` | Triangle dégradé, colombe en blanc |
+| `logo_house.svg` / `.png` / `.ico` | Triangle vert uni avec toit et cheminée, colombe en blanc |
+| `logo_house2.svg` / `.png` / `.ico` | `logo_house` avec le texte « Droit au calme » souligné |
 
 ## Installation
 
