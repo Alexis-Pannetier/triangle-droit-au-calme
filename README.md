@@ -1,5 +1,10 @@
 # Triangle Droit au Calme — Logo
 
+<p align="center">
+  <img src="logo_white.png" alt="Logo Triangle Droit au Calme blanc" width="300">
+  <img src="logo_transparent.png" alt="Logo Triangle Droit au Calme transparent" width="300">
+</p>
+
 Sources SVG du logo et export automatique en PNG.
 
 | Fichier | Description |
